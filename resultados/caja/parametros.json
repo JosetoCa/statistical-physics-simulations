@@ -1,0 +1,69 @@
+{
+  "masa_uma": 86.909180527,
+  "L0_m": 1e-05,
+  "cf": "periodica",
+  "N_gc": [
+    100,
+    1000,
+    10000,
+    100000
+  ],
+  "N_mc": 500,
+  "t_mc": [
+    0.1,
+    1.8,
+    18
+  ],
+  "barridos_term": 500,
+  "barridos_med": 2500,
+  "barridos_mb": 1200,
+  "N_alpha": 1000,
+  "T_alpha_nK": [
+    10.0,
+    20.0,
+    40.0
+  ],
+  "alpha_rango": [
+    0.3,
+    3.0
+  ],
+  "N_fs": [
+    100,
+    215,
+    464,
+    1000,
+    2154,
+    4642,
+    10000,
+    21544,
+    46416,
+    100000,
+    215443,
+    464159,
+    1000000
+  ],
+  "N_fluct": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400
+  ],
+  "t_fluct": 0.5,
+  "N_rampa": 300,
+  "rampa_T_rel": 0.8,
+  "rampa_alpha": [
+    0.6,
+    2.0
+  ],
+  "rampa_barridos_lenta": 2000,
+  "rampa_barridos_rapida": 60,
+  "rampa_replicas": 12,
+  "semilla": 20261116,
+  "eps1_nK_alpha1": 0.27543811417482766,
+  "modo_rapido": false,
+  "Z3_2_numerico": 16.532315451596265,
+  "tiempo_s": 168.6
+}

@@ -1,0 +1,14 @@
+{
+  "modo_rapido": false,
+  "N_comp": 50000,
+  "N_mc": 400,
+  "gamma_caja": 1.5373189734440325,
+  "gamma_armonico": 2.8321413706318546,
+  "pendiente_dTc_caja": 1.048498690243878,
+  "pendiente_dTc_armonico": -0.7448393681199619,
+  "pendiente_fluct_caja_ex": 1.3841704798413117,
+  "pendiente_fluct_caja_1e5": 1.3545597052492069,
+  "pendiente_fluct_armonico_ex": 0.9029661903001195,
+  "pendiente_fluct_armonico_1e5": 0.9325658799145262,
+  "tiempo_s": 45.4
+}
